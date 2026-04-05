@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+opencv-python
+ultralytics
+pydantic
+python-multipart
+pandas
+plotly
+requests

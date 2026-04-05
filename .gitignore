@@ -1,0 +1,30 @@
+# Environments
+venv/
+env/
+.env
+
+# Models
+*.pt
+*.onnx
+
+# Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Databases and Snapshots
+database/*.db
+snapshots/*.jpg
+snapshots/*.png
+
+# YOLO / Log runs
+runs/
+
+# Images / Screenshots in root
+*.png
+*.jpg
+*.jpeg
+
+# OS generated files
+.DS_Store
+Thumbs.db

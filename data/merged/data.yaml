@@ -1,0 +1,14 @@
+names:
+- person
+- helmet
+- head
+- with_vest
+- no_vest
+- normal-action
+- suspicious-suspect
+- victim
+- weapon
+nc: 9
+test: C:\Users\ziamu\OneDrive\Desktop\PROJECTS\RAMADAN PROJECTS\safevision-ai\data\merged\test\images
+train: C:\Users\ziamu\OneDrive\Desktop\PROJECTS\RAMADAN PROJECTS\safevision-ai\data\merged\train\images
+val: C:\Users\ziamu\OneDrive\Desktop\PROJECTS\RAMADAN PROJECTS\safevision-ai\data\merged\valid\images

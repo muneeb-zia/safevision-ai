@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['normal-action', 'suspicious-suspect', 'victim', 'weapon']
+
+roboflow:
+  workspace: robopatrol
+  project: suspicious-activity-detection-bvirk
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/robopatrol/suspicious-activity-detection-bvirk/dataset/2
